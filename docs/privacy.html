@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeroVault Privacy Policy</title>
+<style>
+  :root { --bg: #fff; --fg: #0f172a; --muted: #475569; --brand: #4f46e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1120; --fg: #e2e8f0; --muted: #94a3b8; --brand: #818cf8; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 80px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; } h2 { margin-top: 2rem; font-size: 1.2rem; }
+  p.meta { color: var(--muted); margin-top: 0; } a { color: var(--brand); } li { margin: .3rem 0; }
+  strong { font-weight: 650; }
+</style>
+</head>
+<body>
+<main>
+<h1>VeroVault Privacy Policy</h1>
+<p class="meta">Last updated: 28 November 2026</p>
+<p>VeroVault is a browser extension that stores your personal details, resumes, saved answers and notes so it can fill web forms for you. It is built so that <strong>your data never leaves your device</strong>.</p>
+<h2>What VeroVault stores</h2>
+<ul>
+<li>Profile details you enter (name, contact details, address, work preferences, links, experience, education, skills, languages and custom fields).</li>
+<li>Resume files you upload.</li>
+<li>Saved answers and notes you write.</li>
+<li>Per-site preferences (whether VeroVault is on for a site, and which fields you have told it how to fill).</li>
+<li>Settings such as the auto-lock time.</li>
+</ul>
+<p>All of this is stored locally in your browser profile. If you set a master password, everything except settings is encrypted with AES-256-GCM using a key derived from your password (PBKDF2-SHA256, 600,000 iterations). The unlocked key is kept only in memory and is cleared when the browser closes or the vault auto-locks.</p>
+<h2>What VeroVault does not do</h2>
+<ul>
+<li>It does not send your data anywhere. VeroVault has no servers, no accounts and no analytics, and it makes no network requests.</li>
+<li>It does not sell, share or transfer your data to anyone.</li>
+<li>It does not use your data for advertising, creditworthiness or any purpose other than filling forms for you.</li>
+<li>It never fills password, payment-card, bank or government-ID fields.</li>
+</ul>
+<h2>Website access</h2>
+<p>VeroVault runs on the websites you visit so it can recognise form fields and fill them <strong>when you ask</strong> (the Autofill button, the toolbar popup, the keyboard shortcut or the right-click menu). A web page only ever receives the specific values that are being filled into its fields. VeroVault does not read or record page content for any other purpose.</p>
+<h2>Your control</h2>
+<ul>
+<li>Export your data at any time from <strong>Dashboard → Backup</strong>. The file is created on your computer and can be encrypted with a password.</li>
+<li>Erase everything from <strong>Dashboard → Backup → Erase all data</strong>, or by removing the extension.</li>
+</ul>
+<h2>Contact</h2>
+<p>Questions or concerns: <a href="https://github.com/anmol110923/verovault/issues">open an issue on GitHub</a>.</p>
+</main>
+</body>
+</html>

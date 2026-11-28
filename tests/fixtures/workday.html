@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Apply - Product Designer - Globex</title></head>
+<body>
+<div data-automation-id="applyFlowPage">
+  <h2>My Information</h2>
+  <div data-automation-id="formField-legalNameSection_firstName">
+    <div id="lbl-first">Given Name(s)</div>
+    <input data-automation-id="legalNameSection_firstName" aria-labelledby="lbl-first" class="controlled">
+  </div>
+  <div data-automation-id="formField-legalNameSection_lastName">
+    <div id="lbl-last">Family Name</div>
+    <input data-automation-id="legalNameSection_lastName" aria-labelledby="lbl-last" class="controlled">
+  </div>
+  <div><div>Address Line 1</div><input data-automation-id="addressSection_addressLine1" class="controlled"></div>
+  <div><div>City</div><input data-automation-id="addressSection_city" class="controlled"></div>
+  <div><div>State</div>
+    <select data-automation-id="addressSection_countryRegion"><option value="">Select One</option><option value="CA">California</option><option value="NY">New York</option><option value="TX">Texas</option></select></div>
+  <div><div>Postal Code</div><input data-automation-id="addressSection_postalCode" class="controlled"></div>
+  <div><div>Phone Device Type</div><select data-automation-id="phone-device-type"><option>Mobile</option><option>Home</option></select></div>
+  <div><div>Country Phone Code</div><input data-automation-id="countryPhoneCode" class="controlled"></div>
+  <div><div>Phone Number</div><input data-automation-id="phone-number" type="tel" class="controlled"></div>
+  <div><div>Email Address</div><input data-automation-id="email" class="controlled"></div>
+  <div><div>Password</div><input type="password" data-automation-id="password"></div>
+  <div><div>Social Security Number</div><input data-automation-id="ssn"></div>
+</div>
+<pre id="state">{}</pre>
+<script>
+  // Mimics a React-controlled form: state only changes through input events.
+  const state = {};
+  document.querySelectorAll('.controlled').forEach((el) => {
+    el.addEventListener('input', (e) => {
+      state[el.dataset.automationId] = e.target.value;
+      document.getElementById('state').textContent = JSON.stringify(state);
+    });
+  });
+</script>
+</body>
+</html>

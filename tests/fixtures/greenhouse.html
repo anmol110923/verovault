@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Job Application for Senior Engineer at Acme Robotics</title></head>
+<body>
+<h1>Senior Engineer</h1>
+<form id="application_form">
+  <div class="field"><label for="first_name">First Name *</label><input type="text" id="first_name" name="job_application[first_name]"></div>
+  <div class="field"><label for="last_name">Last Name *</label><input type="text" id="last_name" name="job_application[last_name]"></div>
+  <div class="field"><label for="email">Email *</label><input type="text" id="email" name="job_application[email]"></div>
+  <div class="field"><label for="phone">Phone</label><input type="text" id="phone" name="job_application[phone]"></div>
+  <div class="field"><label for="resume">Resume/CV *</label><input type="file" id="resume" name="resume" style="display:none"><button type="button">Attach</button></div>
+  <div class="field"><label for="cover_letter">Cover Letter</label><input type="file" id="cover_letter" name="cover_letter" style="display:none"></div>
+  <div class="field"><label for="q_linkedin">LinkedIn Profile</label><input type="text" id="q_linkedin" name="job_application[answers_attributes][0][text_value]"></div>
+  <div class="field"><label for="q_website">Website</label><input type="text" id="q_website" name="job_application[answers_attributes][1][text_value]"></div>
+  <div class="field"><label for="q_country">Country</label>
+    <select id="q_country"><option value="">Please select</option><option value="CA">Canada</option><option value="US">United States</option><option value="GB">United Kingdom</option></select></div>
+  <div class="field"><label for="q_sponsor">Will you now or in the future require visa sponsorship?</label>
+    <select id="q_sponsor"><option value="">--</option><option>Yes</option><option>No</option></select></div>
+  <fieldset><legend>Are you legally authorized to work in the United States?</legend>
+    <label><input type="radio" name="auth" value="1"> Yes</label>
+    <label><input type="radio" name="auth" value="0"> No</label>
+  </fieldset>
+  <div class="field"><label for="q_why">Why do you want to work at Acme Robotics?</label><textarea id="q_why"></textarea></div>
+  <div class="field"><label for="q_hear">How did you hear about us?</label><input type="text" id="q_hear"></div>
+  <div class="field"><label for="gender">Gender</label><select id="gender"><option value="">Decline to self-identify</option><option>Male</option><option>Female</option></select></div>
+  <div class="field"><label for="veteran">Veteran Status</label><select id="veteran"><option value="">Please select</option><option>I am a veteran</option></select></div>
+  <button type="submit">Submit Application</button>
+</form>
+</body>
+</html>
